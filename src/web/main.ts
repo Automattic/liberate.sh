@@ -67,7 +67,7 @@ function restartStrike( element: Element ) {
 const MAKERS = [
 	{
 		name: 'WordPress Studio',
-		href: 'https://developer.wordpress.com/studio/',
+		href: 'https://wordpress.studio/',
 		logo: 'studio.svg',
 		ratio: 1,
 		label: 'WordPress Studio',
@@ -179,7 +179,7 @@ function showForm( prefill: string ) {
 				<li><strong>Paste your address.</strong> We copy your pages, images and design. Your site
 					stays exactly as it is.</li>
 				<li><strong>Download your WordPress site.</strong> You get one file you can open in
-					<a href="https://developer.wordpress.com/studio/">WordPress Studio</a>, the free, open-source desktop app for Mac,
+					<a href="https://wordpress.studio/">WordPress Studio</a>, the free, open-source desktop app for Mac,
 					Windows and Linux, and change on your own computer.</li>
 				<li><strong>Put it online.</strong> Publish it from WordPress Studio to WordPress.com or
 					Pressable, or take it to any WordPress host.</li>
@@ -425,7 +425,7 @@ const done = ( job: JobView ) => `
 		or any WordPress host.
 	</p>
 	<p class="hosts try">
-		In no hurry? Open it in <a href="https://developer.wordpress.com/studio/">WordPress Studio</a>, the free,
+		In no hurry? Open it in <a href="https://wordpress.studio/">WordPress Studio</a>, the free,
 		open-source desktop app, and make it yours on your own machine first — change the colours,
 		rewrite the words, break things. Publish when it feels like yours. Building with Claude Code,
 		Codex or Cursor? Copy the setup prompt, paste it in, and it does the setting up for you.
@@ -433,7 +433,7 @@ const done = ( job: JobView ) => `
 	<details class="how">
 		<summary>How do I move in?</summary>
 		<ol>
-			<li>Install <a href="https://developer.wordpress.com/studio/">WordPress Studio</a>, the free,
+			<li>Install <a href="https://wordpress.studio/">WordPress Studio</a>, the free,
 				open-source desktop app for Mac, Windows and Linux.</li>
 			<li>Add a site, choose <strong>Import</strong>, and drop this zip in. WordPress Studio
 				creates a site from your files and database.</li>

@@ -11,7 +11,7 @@ export function setupPrompt( job: Pick< JobView, 'id' | 'host' | 'expiresAt' >, 
 				timeStyle: 'short',
 		  } ) }.`
 		: '';
-	return `I used liberate.sh to turn my website ${ job.host } into a WordPress site. Set it up for me as a new local site in WordPress Studio (https://developer.wordpress.com/studio/), start it, and give me its address.
+	return `I used liberate.sh to turn my website ${ job.host } into a WordPress site. Set it up for me as a new local site in WordPress Studio (https://wordpress.studio/), start it, and give me its address.
 
 The site is a zip: ${ origin }/api/jobs/${ job.id }/files/site
 - That link redirects to a short-lived download, so request it fresh rather than reusing an old redirect.${ until }
